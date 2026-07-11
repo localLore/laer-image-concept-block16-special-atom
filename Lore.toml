@@ -13,11 +13,11 @@ placeholder_key = "_"
 placeholder_key_escape = "\\_"
 
 [renderer]
-site_title = "?"
+site_title = "laer-image-concept-block16-special-atom"
 from_lore_path = "./docs"
 to_html_path = "./target"
 lang = "zh-CN"
-link_base = "https://localLore.github.io/?"
+link_base = "https://localLore.github.io/laer-image-concept-block16-special-atom"
 scripts = [
     "https://fleetinglore.github.io/lore-pages-src/default/main.js",
 ]

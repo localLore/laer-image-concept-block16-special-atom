@@ -1,1 +1,3 @@
 # local lore
+
+![](output.png)
